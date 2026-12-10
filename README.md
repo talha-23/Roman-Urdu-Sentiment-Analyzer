@@ -124,7 +124,7 @@ The project evaluates models using:
 ## Team
 
 - Muhammad Talha — AI Model & Algorithm Development
-- Nikah Shad — Data Collection & Preprocessing
+- Anika Irshad — Data Collection & Preprocessing
 - Sana Iram — Evaluation, Interface & Report
 - Insha Khan — Team Leader & Integration
 
