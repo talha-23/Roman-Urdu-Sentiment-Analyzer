@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1 Score
+Naive Bayes,0.650746,0.721117,0.411221,0.387055
+Logistic Regression,0.729851,0.671669,0.713136,0.68651
+Multilingual BERT,0.68209,0.599261,0.592045,0.595408

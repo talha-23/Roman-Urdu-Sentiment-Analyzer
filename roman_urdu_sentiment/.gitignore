@@ -1,0 +1,12 @@
+
+venv/
+transformer_env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
