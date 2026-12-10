@@ -52,7 +52,7 @@ def calculate_metrics(result):
     }
 
 def train_transformer():
-    df = pd.read_csv("data/cleaned_reviews.csv")
+    df = pd.read_csv("data/cleaned_reviews_corrected.csv")
 
     label_map = {
         "Negative": 0,

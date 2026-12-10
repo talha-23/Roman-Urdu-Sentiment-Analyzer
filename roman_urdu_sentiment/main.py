@@ -10,7 +10,7 @@ from models.logistic_regression import train_logistic_regression
 from models.save_models import save_models
 from utils.preprocessing import prepare_dataset
 
-df = prepare_dataset()
+df = pd.read_csv('data/cleaned_reviews_corrected.csv')
 
 x = df['review']
 y = df['sentiment']

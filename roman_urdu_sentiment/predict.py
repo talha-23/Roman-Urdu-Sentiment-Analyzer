@@ -4,8 +4,8 @@ import torch
 from transformers import AutoTokenizer, AutoModelForSequenceClassification
 from utils.preprocessing import clean_text
 
-nb_model = joblib.load("models/saved/naive_bayes.pkl")
 lr_model = joblib.load("models/saved/logistic_regression.pkl")
+nb_model = joblib.load("models/saved/naive_bayes.pkl")
 vectorizer = joblib.load("models/saved/tfidf_vectorizer.pkl")
 
 model_path = "models/saved/transformer_model"
@@ -20,22 +20,25 @@ label_map = {
     2: "Positive"
 }
 
-print("ROMAN URDU SENTIMENT ANALYSIS")
+print("\nROMAN URDU SENTIMENT ANALYZER")
 print("Type exit to close the program")
 
 while True:
     review = input("\nEnter your review: ")
 
-    if review.lower() == "exit":
+    if review.lower().strip() == "exit":
         print("Program closed")
         break
 
-    cleaned_review = clean_text(review)
+    if not review.strip():
+        print("Please enter a review.")
+        continue
 
+    cleaned_review = clean_text(review)
     review_features = vectorizer.transform([cleaned_review])
 
-    nb_result = nb_model.predict(review_features)[0]
     lr_result = lr_model.predict(review_features)[0]
+    nb_result = nb_model.predict(review_features)[0]
 
     inputs = tokenizer(
         cleaned_review,
@@ -50,6 +53,11 @@ while True:
 
     bert_result = label_map[torch.argmax(outputs.logits, dim=1).item()]
 
-    print("\nNaive Bayes:", nb_result)
+    print("\n" + "=" * 35)
+    print("FINAL SENTIMENT:", lr_result.upper())
+    print("=" * 35)
+    print("Model comparison:")
     print("Logistic Regression:", lr_result)
+    print("Naive Bayes:", nb_result)
     print("Multilingual BERT:", bert_result)
+    print("=" * 35)
