@@ -1,133 +1,167 @@
+# Roman Urdu Sentiment Analyzer
 
-# Roman Urdu Sentiment Analysis
-
-An AI-powered sentiment analysis system that classifies Roman Urdu customer reviews into three categories: Positive, Negative, and Neutral.
+An NLP-based sentiment analysis system that classifies Roman Urdu customer reviews into three categories: **Positive**, **Negative**, and **Neutral**.
 
 ## Project Overview
 
-This project uses Natural Language Processing (NLP) and Machine Learning techniques to understand customer opinions expressed in Roman Urdu.
+This project uses Natural Language Processing (NLP) and Machine Learning techniques to understand customer opinions written in Roman Urdu.
 
-It compares three trained models:
+It includes three sentiment classification models:
+
 - Naive Bayes
 - Logistic Regression
-- Multilingual BERT
+- Fine-tuned Multilingual BERT (`bert-base-multilingual-cased`)
+
+The system also includes a rule-based correction layer for selected negative and neutral phrases.
 
 ## Features
 
-- Roman Urdu review preprocessing
+- Roman Urdu text preprocessing and normalization
+- Spam review filtering and duplicate removal
 - Three-class sentiment classification
-- Machine Learning and Transformer-based models
-- Model performance comparison
-- Confusion matrices and error analysis
-- Interactive Streamlit web dashboard
+- TF-IDF feature extraction using word and character n-grams
+- Logistic Regression and Naive Bayes classification
+- Fine-tuned Multilingual BERT model
+- Rule-based handling of selected negation and neutral phrases
+- Interactive command-line prediction using `predict.py`
+- Streamlit web dashboard using `app.py`
+- Model comparison and confusion matrix generation
 
 ## Technologies Used
 
 - Python
-- Pandas
-- NumPy
+- Pandas and NumPy
 - Scikit-learn
 - PyTorch
 - Hugging Face Transformers
 - Streamlit
 - Matplotlib
 
+## Dataset
+
+The project uses Roman Urdu customer reviews collected from Daraz.
+
+The cleaned and corrected dataset contains approximately **3,344 reviews** in the currently evaluated version.
+
+The dataset contains three sentiment classes:
+
+- Positive
+- Negative
+- Neutral
+
+The data preprocessing pipeline removes spam reviews, missing values, empty reviews, and duplicate entries.
+
 ## Model Performance
+
+The following results are from the previously evaluated test run.
 
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
-| Naive Bayes | 65.07% | 38.71% |
-| Logistic Regression | 72.99% | 68.65% |
-| Multilingual BERT | 68.21% | 59.54% |
+| Naive Bayes | 61.58% | 31.05% |
+| Logistic Regression | 79.37% | 73.85% |
+| Multilingual BERT | 72.84% | 62.61% |
 
-Logistic Regression achieved the highest accuracy and Macro F1 score in the current evaluation.
+**Note:** These are individual model results. The rule-based correction layer can change selected final predictions, but its performance has not been independently evaluated. No ensemble accuracy is claimed.
 
 ## Project Structure
 
 ```text
-roman-urdu-sentiment-analysis/
+Roman-Urdu-Sentiment-Analyzer/
 │
-├── data/
-│   ├── darazreviews.csv
-│   └── cleaned_reviews.csv
-│
-├── models/
-│   ├── naive_bayes.py
-│   ├── logistic_regression.py
-│   ├── tfidf.py
-│   ├── transformer.py
-│   └── saved/
-│
-├── results/
-│   ├── model_comparison.csv
-│   ├── error_analysis.csv
-│   └── confusion_matrices/
-│
-├── utils/
-│   └── preprocessing.py
-│
-├── app.py
-├── predict.py
-├── main.py
-├── requirements.txt
-└── README.md
+└── roman_urdu_sentiment/
+    ├── data/
+    │   ├── darazreviews.csv
+    │   └── cleaned_reviews_corrected.csv
+    │
+    ├── models/
+    │   ├── naive_bayes.py
+    │   ├── logistic_regression.py
+    │   ├── tfidf.py
+    │   ├── transformer.py
+    │   └── saved/
+    │       ├── naive_bayes.pkl
+    │       ├── logistic_regression.pkl
+    │       ├── tfidf_vectorizer.pkl
+    │       └── transformer_model/
+    │
+    ├── utils/
+    │   └── preprocessing.py
+    │
+    ├── results/
+    │
+    ├── app.py
+    ├── main.py
+    ├── predict.py
+    └── requirements.txt
 ```
 
 ## Installation
 
-Clone the repository:
+### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/roman-urdu-sentiment-analysis.git
+git clone https://github.com/YOUR-USERNAME/Roman-Urdu-Sentiment-Analyzer.git
+cd Roman-Urdu-Sentiment-Analyzer/roman_urdu_sentiment
 ```
 
-Open the project folder:
+Replace `YOUR-USERNAME` with your GitHub username.
+
+### 2. Create a virtual environment
 
 ```bash
-cd roman-urdu-sentiment-analysis
+python -m venv venv
 ```
 
-Create a virtual environment:
+### 3. Activate the virtual environment
+
+Windows:
 
 ```bash
-python -m venv transformer_env
+venv\Scripts\activate
 ```
 
-Activate it on Windows:
+### 4. Install dependencies
 
 ```bash
-transformer_env\Scripts\activate
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
 ## Run the Application
 
+### Command-line predictor
+
 ```bash
-streamlit run app.py
+python predict.py
 ```
 
-## Model Results
+### Streamlit web dashboard
 
-The project evaluates models using:
+```bash
+python -m streamlit run app.py
+```
+
+## Model Evaluation
+
+The project evaluates its models using:
+
 - Accuracy
 - Precision
 - Recall
 - Macro F1 Score
-- Confusion Matrix
-- Error Analysis
+- Confusion Matrices
+- Classification Reports
+
+These metrics help compare the performance of different classification approaches, particularly across the three sentiment classes.
 
 ## Team
 
-- Muhammad Talha — AI Model & Algorithm Development
-- Anika Irshad — Data Collection & Preprocessing
-- Sana Iram — Evaluation, Interface & Report
-- Insha Khan — Team Leader & Integration
+- **Muhammad Talha** — AI Model and Algorithm Development
+- **Anika Irshad** — Data Collection and Preprocessing
+- **Sana Iram** — Evaluation, Interface and Report
+- **Insha Khan** — Team Leader and Integration
 
 ## Project Purpose
 
-This project demonstrates how machine learning and NLP can be used to understand customer feedback written in Roman Urdu.
+The purpose of this project is to explore how NLP, Machine Learning, and Transformer-based models can classify customer feedback written in Roman Urdu.
+
+It demonstrates the challenges of Roman Urdu text normalization, sentiment classification, negation handling, and evaluation of multiple machine learning approaches.
