@@ -1,0 +1,159 @@
+cleaned_review,actual,lr_pred,nb_pred
+aa jackat hai,Positive,Neutral,Positive
+mai bohat zada mutmayeen hon iss locket se kyunkay mujhe ye aik dum aisi hay mili hai jaisi ye picture mai dikhayi gayi thi aur mujhe iski quality bhi pasand aayi dono chain aur locket bilkul sahi thi aur pehnnay mai bhi bilkul_NEG no_defect_theek nahi,Positive,Negative,Negative
+mein nahi yeh_NEG mera pehla order daraz se diya tha aur iss cheez ka maqsad iss ke kaam ke kaamil tha,Positive,Negative,Negative
+nice product good quality fast shipping reasonable price,Positive,Neutral,Positive
+mein zaroor yeh kahoon ga ke yeh bohat_NEG awla_NEG hai nahi sirf_NEG meri daarhi barh rahi hai balkay poori bhi horhi_NEG hai jaha_NEG nahi aati_NEG thi shukirya daraz,Negative,Positive,Positive
+garnier ka face wash sab se awla hai,Neutral,Positive,Positive
+internatinal relations ki definition abhi_NEG tak_NEG final_NEG nahi hui hai dunya mein fun fact,Neutral,Negative,Negative
+expiry date april thi aur mujhe yeh may mein mila,Negative,Positive,Positive
+ya acha hai keemat ke nisbat,Positive,Neutral,Positive
+pics_NEG jaisay_NEG toh_NEG nahi aye_NEG lekin bohat ache spiner baighay hai some spiners are very expensive in market lekin yahan par par spiner mai para hai its aa very good experience,Negative,Positive,Negative
+mein ny aaj yeh phone khareeda hai aur yeh iss behtareen phone hai jo aap ko iss budget mein mil sakay ga behtareen karkardagi kaam roshni wali soorat e haal mein kamera_NEG itna_NEG achchca_NEG nahi hai warna aik achchca soda hai,Positive,Negative,Positive
+quailty theek hay hai bot jesi title video mein btai jati vesi ny hai,Positive,Neutral,Neutral
+cream tu theek hai par itnay baray jar se nikalti kya hai sirf g jo mushkil se days chalti hai,Negative,Neutral,Negative
+machar hum se door rehne par majboor,Positive,Neutral,Negative
+bohat asan aur chota hai size may,Positive,Negative,Positive
+stand_NEG nahi mila_NEG iss ke sath,Negative,Neutral,Negative
+bohat mufeed gadget laazmi honi chaye pasand hau,Neutral,Positive,Positive
+meri shirt ka size hai jis ka size thx hai,Neutral,Negative,Negative
+lajawab product,Positive,Neutral,Positive
+yeh bohat mehngi hai aap iss ko aik khilonay ke dukaan se khareed saktay hain,Negative,Positive,Positive
+bottle nisf thi aur nateeja_NEG bohat_NEG aaccha_NEG nahi hai,Neutral,Negative,Negative
+sb iss ko khareed lo,Neutral,Negative,Positive
+game mohar pack_NEG haalat_NEG mein nahi aya_NEG tha lekin shart yeh hai ke yeh sirf_NEG seal_NEG ke baghair sirf_NEG aik naye khareeda disk ki terhan tha,Negative,Positive,Negative
+tarseel slow thi lekin baqi sab kuch theek se kaam kar raha hai,Positive,Negative,Positive
+achi russi wohi mila jo order kia,Negative,Neutral,Negative
+heating_NEG system_NEG acha_NEG nahi hai wax beans sahi_NEG tarah_NEG pighalte_NEG nahi hain,Positive,Neutral,Negative
+meterial bohat hi light hai iska many m aik bedsheet set liya tha wo iss se bohat bhter hai sorry_NEG mjhy_NEG pasand_NEG nahi eay_NEG ye bulky m isy wapis bhjwany ka soch rahi hon thanks,Neutral,Negative,Negative
+kia stand net mein moajood hai,Negative,Neutral,Neutral
+may koi_NEG acha_NEG phone_NEG nahi jaanta_NEG market may ya pura packge hai style ka money ka,Positive,Neutral,Negative
+yeh_NEG aik_NEG jaisay_NEG nahi hain jaisa ke un ki tashheer ki jarahi hai mein maadi miyaar ke sath sath un jootay ke design se bhi mutmain_NEG nahi hon_NEG halaank sara din pahannay mein tanha hi aram da hai iss ki takmeel ka fuqdaan hai,Positive,Negative,Negative
+hum iss ka istemaal ker raha hai aur hum ne isko behad acha paaya hai,Positive,Neutral,Positive
+elo aap ki products bohat aala hain mein ne aap se shopping ki aap ne_NEG mujhe_NEG mayoos_NEG nahi kya_NEG,Positive,Negative,Negative
+kaam miyaar ka mawaad aur lachak dar kamar baind ke liye kaam se kaam lamhay tak mumkin ho,Neutral,Negative,Negative
+eay dont know why shave karti huwe stop ho gai_NEG phir_NEG chali_NEG nahi,Negative,Neutral,Neutral
+jab yeh aa gaya tu yeh sab kuch oopar dont hogaya lekin mein ne nazar andaaz kya ke dint cuz hostel mein kaam ke baarey mein ziyada se ziyada hai aisa lagta hai ke iss_NEG ka thandak_NEG nahi hota lekin jab aap iss cheez ko dekhty hain woh ghumte hain yeh dekhty hain sardiyoon par hostel ke liye achcha,Positive,Negative,Negative
+uthn ach ny hai jitna may ny socha tha,Negative,Neutral,Neutral
+joron ko achi terhan_NEG se jora_NEG nahi gya_NEG jis mein pani ki psi aayi hai aur jab aap aisa karte hain to tamam seal aur joor khud kholnay shuru ho jatay hain,Positive,Negative,Negative
+bohat kaam miyaar paisay ki fazeelat mein bohat napasandeedah hon,Negative,Positive,Positive
+ye_NEG istemaal_NEG nahi ho skta jb hum mobile ko stand ke sath jorte hain stand gir_NEG jata_NEG wazan_NEG nahi utha_NEG skta mobile ka,Negative,Neutral,Negative
+tezz tarseel jaisa add mein dikhaya gya hai,Positive,Neutral,Neutral
+may kush ho quality sai hai paso ke lihaz se,Negative,Neutral,Neutral
+bara acha masnoaat hai iss se waqt bachta hai,Neutral,Positive,Positive
+pi s kntrolr girift mein bunyadi tor par mere angothay aur stick ke mabain ragar muhayya karta hai taakay paicheeda injaam day saken jis mein mukhtalif harkato ki zaroorat hoti hai lehaza yakeeni tor par ghanton gimng ke baad mere haath paseenay ho jatay hain aur yeh meri satah taq khelna mushkil hojata hai aik bohat hi umdah sakht jo mere angothon ko apni jagah par rakhnay mein muawin hai,Negative,Positive,Positive
+original casio ache rate may,Negative,Neutral,Positive
+mein umeed karta hon ke tarseel jaldi ajaye taakay mein review likh sakoon,Positive,Neutral,Positive
+bohat achcha days mein mila jism par kuch scratch lekin frige ki tamam karkardagi par bohat achcha hai,Positive,Negative,Positive
+tarseel bohat achi aur mayari thi daraz ki taraf se lekin mayar mein thodi kami thi kyun ke kuch diapers leak ker raha thay,Negative,Positive,Positive
+mujhe abhi masnoaat mila lekin iska_NEG box_NEG orignal_NEG nahi jaisay_NEG model nu sm t may dekhaya jab ke masnoaat sm t hai aur packing clearly dekha rhi hai ke isse dobara pack kia_NEG koi_NEG sticker_NEG nahi wegaira_NEG,Neutral,Negative,Negative
+mein neh iss numeral ka order kya numeral same ki terhan hai jaisa ke yeh shabih mein dekhaya ja raha hai rupay ke tehat yeh money ke saudey ke l aa aik achi aur qeemat hai jis ki sifarish ki jati hai,Negative,Positive,Positive
+yeh qmizin iss mausam garma mein meri jane wali hain rangeen tagayur ny mujhe bohat mutasir kya aur mujhe order dainay ka lalach diya aur ab mein un ko haasil karne ke baad vaqata mutmain mutmain hon kyunkay samaan bohat naram hai aur mein un mein arram da mehsoos karta hon yeh misali tor par foot baithta hai aur un mein itna raahat mehsoos hota hai ke sirf silai uchalnay ka miyaar khatam hota hai,Neutral,Positive,Positive
+aik masla hai ke description_NEG poori_NEG nahi di_NEG hui thi region ke baray mein,Negative,Neutral,Negative
+acha hai lekin mayar aur quantity ke lehaz se yeh mehnga hai,Neutral,Positive,Positive
+may intezar kar rhi ho pny order ka,Negative,Neutral,Neutral
+achi masnoaat jaisi picture may waisi hi,Positive,Neutral,Neutral
+eay received thay masnoaat in great condition soo nu complains regarding it its really effective for hair fall and hair loss,Positive,Neutral,Neutral
+yeh bohat jadeed aur vaqata helpful madadgaar bhi hai mein abhi kuch arsa se iss ka istemaal kar raha hon aur iss se munsalik honay ka kya matlab hai iss_NEG ki nahi wazahat_NEG hogayi hai iss baind ke liye super likes,Positive,Negative,Negative
+bhai maine du dafa order kia hai done dafa din baad delivery mili hai poor services aat all,Negative,Neutral,Neutral
+bohat achi ghari hai iski tou price bhi bohata chee hai mere saray dostoun mein mujhse poocha iske baray mein meine tou abhi iske uper se sticker_NEG bhi nahi utara_NEG iske leather ki quality se mein khush hoon bohat mazboot ghari hai aur bhari_NEG bhi itni_NEG nahi hai,Positive,Negative,Positive
+jaisay hi meine isse dekha mein iss ka order dena chahta hon aur jo kuch mein ny kya tha iss ka nateeja yeh hai ke yeh mere taraf se bohat bura faisla tha iss waqt ke baad mein ny usay din ke liye koshish ki aur iss ke baad sirf khail hi khelna aur allag kar diya iss ki haalat sirf raddi ki tokri hai agar aap ko yeh order diya hai apne qeemti waqt aur paisa zaya karen ge mein ny fori tor par iss daur ko phainknay ke baad pheink diya jaisa ke iss ke ilawa gharelo dusting_NEG kapray_NEG bhi nahi ban_NEG saka,Neutral,Negative,Negative
+awla mayar aur awla masnoaat mayar barkaraar rakho,Neutral,Positive,Positive
+wabees ki khusboo pehlay bohat achi thi lekin ab_NEG itni_NEG achi_NEG nahi hai mere khyal mein mujhe nakli cheez mili hai,Negative,Positive,Negative
+its good aas compare tu price may aur kya milega,Positive,Neutral,Neutral
+yeh blower bohat acha hai aur istemaal mein roz roz aata hai jab zyada dhool mitti hatani ho ac ke vents aur jaliun mein se nmikalne ke liay yeh acha hai gariun se dhool hataane ke liay bhi aur size bhi iska easily manageable hai asal mein mere garden mein roz mere darakht par se itnay pattay girtay hain ke wo jagah badsurat lagnay lagti hai mein iss blower ke zariye aram se apna garden saaf karleta hon ye zada_NEG bijli_NEG bhi nahi khata_NEG toh_NEG apko_NEG tension_NEG nahi hogi_NEG isko istimaal karte hue aap isse lekar aram se kahin bhi ja saktay hain kyunkay iska size chota hai aur kaam karne mein ye pura hai,Negative,Positive,Positive
+mein nay jo hukum diya woh miyaar mila jis mein uch and tha aur koi pareshani nahi thi aur dono ke rang ache aur kaamil hain,Negative,Positive,Positive
+iss ke sath mohabbat mein khushbodar bohat aaccha hai mujhe_NEG kabhi_NEG nahi mehsoos_NEG hota hai jaisay usay le kar iss maqsad ko pura karta hai aap jald jald narmi day,Positive,Negative,Positive
+uv_NEG ight_NEG nahi hai saal mein led light hai bohat buri bazaaring lekin kaam theek kar rha hain,Neutral,Negative,Negative
+mera_NEG order_NEG hi_NEG nahi deliver_NEG hua mjy din baad bhi isliye mein apko_NEG koi_NEG suggestion_NEG nahi di_NEG skta,Neutral,Negative,Negative
+iss mein koi ox_NEG kibl_NEG shaamil_NEG nahi hai mein ny aik aks kibl khareedi hai aur usay apne laip taap se marboot kar di hai mein sirf head phone ke baen taraf se audio sun sakta hon durust numera,Positive,Negative,Positive
+mujhe yeh wazan kaam karne ki umedon mein poanch gayi hai mein ny kayi mawaqay par iss ki koshish ki hai aur iss belt ka miyaar acha hai fitting theek hai yeh mujhe mukammal tor par foot baithta hai yeh_NEG jald_NEG jaldi_NEG nahi karta_NEG belt_NEG nahi hai khud ko dhondhna hai silai sacha acha hai aur belt ke sath kisi bhi jagah se dheelay dheela_NEG ya kapra_NEG nahi hai iss belt se mashq karna bhi asan hai mein aap ke rastay_NEG mein nahi chalta_NEG matlab yeh ke aap mein koi_NEG harj_NEG nahi rastay_NEG mein yeh aap ko bohat ziyada paseenay mein madad millti hai jo acha hai lekin wazan mein kami ke baray mein mein ny bohat ahem farq dekha,Positive,Negative,Negative
+mayar bus theek hai itni keemat mein bike aur car ke uzar bohat ache hai,Negative,Positive,Positive
+yeh ek dum hi pathar ban jata hai bas iss mein thora sa dost ka issue hai,Positive,Negative,Negative
+phone scratches se bhara hwa tha iss ke istemaal shuda phone lagta hain mujhe,Positive,Neutral,Neutral
+iss case mein cd aur game bilkul theek kaam karta hai lekin iss mein koi_NEG book_NEG nahi hai,Neutral,Negative,Negative
+very baad taste artificial whey protein ka taste kamal ka hai,Positive,Neutral,Positive
+inho ny mujhe white kameez day_NEG hai yellow_NEG nahi,Negative,Neutral,Negative
+jo bhi bacha aata hai pehlay iss khilonay ke sath khelta hai baad mein bakion ko dekhta hai mein mutmaeen hon mayar se,Neutral,Positive,Positive
+mujhe pasand hai stuff ach hai iss ka,Negative,Positive,Positive
+ye makeup aur doosri cheezon ke lia acha hai lekin andhar ka plastic_NEG acha_NEG nahi hai,Positive,Neutral,Neutral
+ya kaafi acha phone hai asa mobile_NEG aur kahi nahi hai,Positive,Neutral,Positive
+redmi note gb raam gb room variant ka intezar hai,Negative,Neutral,Neutral
+sab kuch iss qeemat mein bilkul sahih hai order ke dosray din mosul howa,Neutral,Positive,Positive
+meri pehli online shopping mujhe herat zada herat angaiz kapron se hui jis ki mujhe_NEG umeed_NEG nahi thi peelay rang ke ilawa bhi rang bohat ache thay lekin iss ki wajah yeh hai ke mujhe peelay rang ki tea_NEG shirts_NEG pasand_NEG nahi hain lekin sirf mein qabil zikar quality tea shirts ka hona herat angaiz se ziyada hai,Neutral,Negative,Positive
+bohat achi mayar iss qeemat may apko waisi_NEG miyar_NEG ki nahi mil_NEG skti jaisi hashtag deta hai,Negative,Positive,Positive
+masnoaat sahi saabit hua se mbps copy ki raftaar mili sifarish kardah masnoaat,Negative,Positive,Positive
+mein se toota hua tha lekin acha tha bazaar qeemat se kaam hai,Positive,Negative,Positive
+mian ne isse abhi tak ek bar istamal kiya hai aur iss ne acha kaam kiya,Negative,Positive,Positive
+mein guzashta saloon se honor si istemaal kar raha hon lekin mustaqbil qareeb mein mera programme note ai khareedna hai jo kaam qeemat mein acha phone hai,Negative,Positive,Positive
+disk nayi aur scratch ke begair thi lakinbox toot hua tha,Negative,Neutral,Neutral
+ye kaafi attractive hai sastay rate m e,Neutral,Negative,Negative
+superman par pabandi,Positive,Neutral,Negative
+iss ki qeemat ke mutabiq miyaar bohat aaccha hai bohat ache masnoaat,Neutral,Positive,Positive
+yeh zayada garam aur thandi cheezon ke liye bekar hai bohat kamzor hai,Negative,Positive,Negative
+iss ke sido ki salae_NEG mein finishing_NEG nahi thi iss ko chir ker mayar acha tha aur baithnay mein aram deh hai,Negative,Positive,Positive
+iss miyaar mein iss ki munasib qeemat,Neutral,Positive,Positive
+kahin_NEG bhi nahi mein shararti dog ki terhan doylprz ke sath sanat mein sab se behtar mein se aik ke tor par si dd project red ka ehtram karne aya tha voucher series mein mera pehla khail tha aur iss ki bajaye ghair mutawaqqa tha ke ab mein usay abhi taq behtareen khelon mein se aik samjhta_NEG hon_NEG unhon_NEG nahi iss_NEG terhan ke purani khuli duniya ko peda kya aur zindagi ki kahani se bhara sun hwa hai ke aksar jazbati tor par chalte hain aur huroof ke sath khelon ki raftaar se chalte hain jo bilkul apni krdaron mein pheilatay hain moseeqi shandaar tor par karwai aur tahaqeeq ki tareef karta hai aur bil akhir khail aap ko khaufzadah karta hai aur herat hai ke agar aap dosray ekhtataam par usay kaafi bananay ke liye kaafi musalsal hain kya ground tornay ka tajurbah,Negative,Positive,Positive
+mein in shirts ki quality aur stitching se mutmaeen hon itni achi size ki shirts aur colour quality bhi aisi ke wash mein jaakar_NEG bhi fade_NEG nahi ho in sab ko maddenazar rakh kay price mein bohat fit hain,Positive,Negative,Positive
+mujhe aaj mera order mila aur meine check kia hai yeh bilkul theek hai,Negative,Positive,Negative
+mujhe tou yeh fitness band bohat pasand aya hai yeh tou mujhe har din update akrta rehta hai ke mera heartrate aur mere total steps saray calcultae karke show karta hai aur battery life bhi bohat zyada chalti hai iski,Negative,Positive,Positive
+thora sa fan ho aur necessary thing itni reasonable qeemat may,Positive,Neutral,Positive
+itna_NEG acha_NEG nahi tha aur andar ka round_NEG cutter_NEG nahi tha,Positive,Neutral,Negative
+mere paas iss ki masnoaat hai aur iss ka istemaal asan aur blade ko tabdeel karna asan hai,Positive,Neutral,Positive
+ye umda hai mere_NEG paas_NEG ilfaz_NEG nahi isse_NEG batane ke,Positive,Neutral,Neutral
+lohay ka mayar_NEG acha_NEG nahi aur wo chotay tukro mein pigal jata hai,Positive,Negative,Negative
+mere liay tou yeh tummy trimmer abra acha kaam karraha hai iss ko istemaal roz karta hoon aur jitna asan hai utna hi faidaymand hia roz kuch minute lagati hon ispe,Neutral,Positive,Positive
+masnoaat achi hai lekin ye_NEG se ziada_NEG nahi,Positive,Negative,Positive
+aybeez bohat acha hai online duniya may,Positive,Neutral,Neutral
+mein daraz ki khidmat se khush hon kyunkay iss ne bohat jald aur bohat aaccha mein haasil kya lekin iss ki masnoaat ke sath_NEG mein mutmain_NEG nahi hon_NEG kyunkay jab mein ne iss ke chehray par lagaya aur usay le liya tu mein ne aik gulu ki terhan mehsoos kya yeh bohat chip chapa tha aur mujhe iss ka istemaal karne ke baad_NEG koi_NEG nateeja_NEG nahi mila_NEG,Positive,Negative,Negative
+iss numeral ke baray mein jaizay parheen socha ke mujhe iss ki koshish karni chahiye kal jacket mili hai aur yeh behtar hai ke mein ne socha ke aisa hoga,Positive,Negative,Negative
+acha kaam kar raha hai mujhe kisi kisam_NEG ko no_defect_theek nahi aya_NEG mein aasani se tarha tarha ki vegies kaat leti houn,Positive,Negative,Negative
+mein nahi apne_NEG refrigrator ko aik nichale hissay ke sath samnay aur aik dint kharab paint ki janib se haasil kya,Negative,Neutral,Negative
+mein bilkul mutmaeen ho iss cheez se yeh bohat awla hai darhi ke liye bilkul jalan ko khatam ker deta hai aur jaisa kaha gaya tha website par waisi hi khsuboo hai,Negative,Positive,Positive
+battery achi hai taqreeban teen din ka back up lekin jab aap iss gharri mein ularam ko adjust karte hain ya jab bhi cal msg aata hai tu iss se kampan hojata hai aur jab_NEG mein chal_NEG nahi raha_NEG hon iss waqt bhi un iqdamaat ki tadaad mein izafah hota hai jab mein jaagta hon tu ziyada tar yeh ularam ki wajah se kampan ke qadmon bcz ka kehna hai iss numeral ka maqsad mere liye chalanay ke liye hai iss_NEG ki koi_NEG nahi,Positive,Negative,Negative
+hamesha se xiaomi ka fan rha aur iss phone ne apne sath justice kia,Positive,Neutral,Neutral
+pasand ai may isse dun ga,Neutral,Positive,Positive
+yeh daraz par aik acha tajurbah hai naram mawaad khalis chamray ki jacket zip ka miyaar awsome sleeves thora sa taweel hai lekin majmoi tor par har cheez kaamil hai aur dosaron ko intahi sifarish ki jati hai mein usay star ki daraja bandi karoon ga,Negative,Positive,Positive
+barah karam batao ke iss qeemat mein natural gas kit shaamil hai,Negative,Positive,Positive
+isko jab se ghar pe mangwaya hai kaam pehlay se zyada barh gaya hai iska istemaal tou asan hai lekin iska_NEG material_NEG aisa_NEG nahi hai jis pe zyada kaam aasani se hosakay aik du zyada jhatkay laggaye tou yeh tooth jayega aur phir jo kaam hota bhi hai who bhi nia ho payega,Positive,Negative,Negative
+mujhe apki product bohat pasand ai inshallah ainda bhe apsay cheezain lein ge,Negative,Positive,Positive
+subse acha lenovo tab gb gb tk card slot fhd pin pack tk processor android nougat,Positive,Neutral,Neutral
+zikar kardah tamam khususiyaat wahan bulb mein hain aur yeh theek kaam kar rahay hain aur abhi tak mujhe iss ke sath_NEG koi_NEG no_defect_theek nahi hai mere liye yeh bohat hi mufeed hai jaisay raton mein bhi der tak parhna parta hai aur yeh kaafi roshan hai lekin aik haqeeqat pasandana pemanay par mein iss ki sharah hai,Positive,Negative,Negative
+wao nice style,Positive,Neutral,Positive
+mein ne isse khareeda yeh salad bnanay mein kaafi madad karta,Negative,Positive,Positive
+yeh device iss qeemat ki hadd mein bohat aaccha hai kuch log shakal aur specs ke baarey mein confuse hain log_NEG fikar_NEG mand_NEG nahi hain ke yahan iss ki wazahat ki gayi aik hi specs aur shakal hai note pro ki terhan lagta hai lekin asal mein dual back camera ke sath note hai,Negative,Positive,Positive
+product acha hai lekin delivery days mein ki hai,Neutral,Positive,Positive
+bohat aram day hai istemaal me wakai pasand aya,Neutral,Positive,Positive
+achi mobile hai lekin iss ki koi_NEG warenty_NEG nahi hai,Positive,Negative,Negative
+acha hai,Neutral,Positive,Positive
+ahan se aap log lambai ki pemaiesh karen barray size mein sirf inch lamba hai jaali maloomat di gayeen,Negative,Neutral,Negative
+isse feb mein order kiya aur abhi tak theek kaam kar raha tha bunyadi tor par baagh ke spray aur machar waghera ke liye ke liye iss ka istemaal karte hue,Neutral,Negative,Negative
+packet mein uzar hai,Negative,Neutral,Positive
+bohot achi cheez thi yar maine ye_NEG kahin_NEG bhi nahi dekhi_NEG itni zabardast cheez hai yeh exercise ke liye pooray ke pooray kg weights hain yeh quality bhi itni achi hai ke kia bataun,Negative,Positive,Positive
+bohat halka matreial hai dil khuah ny howa le kar noon stik bi eay hay hai nishaan par gi jb halka sa chamach chalaya,Negative,Neutral,Negative
+favourable aur acha hai true locers ke lue,Neutral,Positive,Positive
+mujhe pasand hai aur quality bhi bethr hai iss ki,Negative,Positive,Positive
+mujhe aik naaqis tukda bheja jis ne munasib tareeqay se kaam nah kya ho nah bohat kaam khushi zahir karen aur nah hi daraz se koi order den ge yeh online ka order dena mera pehla tajurbah tha aur yeh acha nahi hai,Positive,Negative,Negative
+sb se acha product hai sirf din may mil gya hai price bhi kaafi kaam hai,Neutral,Positive,Positive
+aaj mila hai mujhe acha phone global hai room chinese_NEG variant_NEG ki nahi highly_NEG recommended,Negative,Neutral,Positive
+may iss p time ny set kar pa rha yha time set karo tu wo bar bar hi show krwta hai,Positive,Neutral,Neutral
+bohat acho deal hai din may hi phone mil gya hai,Neutral,Positive,Positive
+mein mazrat se kehta hon iss belt ne mere matlab_NEG ka kaam_NEG nahi kiya_NEG,Positive,Negative,Negative
+yeh majmoi achi machine hai lekin aik masla hai jo blade tawazun mein se aik hai lekin iss ka kaatna ahcha hai,Negative,Neutral,Neutral
+yeh ac iss qeemat mein behtareen hai lekin sirf masla yeh hai ke iss ka kaam tabdeel hojaye ga aur adjust karne mein bohat mushkil hai lekin iss ki kolng super hai,Negative,Positive,Positive
+mere jaisay paseenay walay haath walay logon ke liye thumb stick girift bohat achi hai mera anghutha hamesha chhari se waisay hi phisal jata tha lekin shukar hai ke yeh paseenay ke angothay ke sath bhi mazboot girift muhayya karta hai mazeed yeh ke mein yeh haqeeqat pasand karta hon ke jab aap pehli jori pehantay ho tu aik izafi jori bhi shaamil hoti hai mere kntrolr ke ilawa achh addition izafay ki wajah se khud hi chhari ki majmoi zindagi bhi barh jati hai,Negative,Positive,Positive
+woh log jo kehte hain ke mohar_NEG asal_NEG nahi hai aur yeh kisi book_NEG ke sath_NEG nahi aya_NEG tha mujhe bitayen ke mein ne bohat se un boxes ko dekha hai aur koi haqeeqi mohar nah thi aur koi book nahi thi,Positive,Negative,Negative
+nah khareedain_NEG acha_NEG miyaar_NEG nahi hai,Negative,Neutral,Negative
+july ko iss phone ka hukum diya july ki subah usay masool sun hwa sab kuch bilkul kaam kar raha hai aur iss ka back cover bhi mila jis ki mujhe_NEG tawaqqa_NEG nahi thi masnoaat ki khidmat aur miyaar se bohat khush hon,Positive,Negative,Positive
+koi_NEG germination_NEG nahi mein ne har cheez ko peat moss pani meethi zameen waghera ki koshish ki hai,Neutral,Negative,Negative
+yeh aap ke balon ko naram karta hai aur aik khobsorat chamak deta hai sirf chand haftay ke liye musalsal istemaal kya jata hai jab sirf kaam karna shuru hota hai har roz laago teen din,Positive,Neutral,Positive
+quality aashi hai mager price ziyada hai jazaa ka jo iss se sasta backet hai blue color wala us ka aur iss ki quality same hi hai,Neutral,Negative,Negative
+agarchay yeh aik service ki masnoaat lekin yeh asal tha istemaal karne ke liye in qisam ki cheezon ko asal hona zaroori hai iss ne kaam kya aur asal mein yahi wajah hai ke mein ne sitaron ka taayun kya,Negative,Positive,Positive
+zaintech pakistan ki sab se tezz card ki service hai,Negative,Neutral,Positive
+meine isko bazaar mein bohat dhoonda lekin mujhe ye daraz ye mila,Positive,Negative,Positive
+lush hau dada may kia jaan chahye_NEG abhi_NEG dhoi_NEG nahi hai shirts tb pata chale ga quality ka asal,Negative,Neutral,Negative
+gigs one ke muqablay mein yeh mukhtalif haalat bohat muashi hai,Neutral,Positive,Positive
+numeral ka miyaar bohat hi achcha hai jo_NEG mein nahi haasil_NEG ki wohi masnoaat,Positive,Negative,Positive
+bahutt acha experience raha st time e shopping ki lekin sath aik aur bhi baat kehna chhaon ga ke aap unique items_NEG sale_NEG keroo_NEG nahi ke wo jo market mein bhi available same design mein,Positive,Negative,Negative
+third class jacket hai jiske sath gandi mayar aur measuring size hai mene isse lota dia hai,Neutral,Negative,Negative
+sb se acha phone hai agar aap se ko huwai ke sath compare kry tu,Neutral,Positive,Neutral
