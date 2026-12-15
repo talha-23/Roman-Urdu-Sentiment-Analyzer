@@ -15,13 +15,17 @@ has_svm = os.path.exists(svm_path)
 svm_model = joblib.load(svm_path) if has_svm else None
 
 model_path = "models/saved/transformer_model"
-has_bert = os.path.exists(model_path)
+weights_path = os.path.join(model_path, "model.safetensors")
+has_bert = os.path.exists(weights_path) and os.path.getsize(weights_path) > 1024
 
 if has_bert:
-    from transformers import AutoTokenizer, AutoModelForSequenceClassification
-    tokenizer = AutoTokenizer.from_pretrained(model_path)
-    bert_model = AutoModelForSequenceClassification.from_pretrained(model_path)
-    bert_model.eval()
+    try:
+        from transformers import AutoTokenizer, AutoModelForSequenceClassification
+        tokenizer = AutoTokenizer.from_pretrained(model_path)
+        bert_model = AutoModelForSequenceClassification.from_pretrained(model_path)
+        bert_model.eval()
+    except Exception:
+        has_bert = False
 
 
 def align_probs(model, features):
